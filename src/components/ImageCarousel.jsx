@@ -5,14 +5,17 @@ import 'slick-carousel/slick/slick-theme.css';
 import './imageCarousel.css';
 
 
+// The site is served from a subfolder, so image paths need the Vite base URL.
+const imagePath = `${import.meta.env.BASE_URL}images/`;
+
 const ImageCarousel = () => {
   const images = [
 
-    '/images/image_lacey.png',
-    '/images/image_LaceyRuger.png',
-    '/images/image_LaceyTyler.png',
-    '/images/image_lacey3.png',
-    '/images/image_ruger.png',
+    `${imagePath}image_lacey.png`,
+    `${imagePath}image_LaceyRuger.png`,
+    `${imagePath}image_LaceyTyler.png`,
+    `${imagePath}image_lacey3.png`,
+    `${imagePath}image_ruger.png`,
 
   ];
 

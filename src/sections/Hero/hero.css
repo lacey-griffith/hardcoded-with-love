@@ -75,7 +75,7 @@
     flex-direction: column;
   }
   .hero-carousel-wrap {
-    width: 100%;
+    width: 228px;
     flex: unset;
   }
 }

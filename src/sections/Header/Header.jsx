@@ -20,7 +20,6 @@ function Header() {
           <a href="#projects">projects</a>
           <a href="#resume">resume</a>
           <a href="#contact">contact</a>
-          <a href="#testimonials">testimonials</a>
         </nav>
       </div>
     </header>
