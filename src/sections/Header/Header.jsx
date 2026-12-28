@@ -16,6 +16,7 @@ function Header() {
         <span className="header-logo">✏️ lacey.hay</span>
         <nav>
           <a href="#about">about</a>
+          <a href="#goals">goals</a>
           <a href="#projects">projects</a>
           <a href="#resume">resume</a>
           <a href="#contact">contact</a>
